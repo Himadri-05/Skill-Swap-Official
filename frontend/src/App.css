@@ -1,0 +1,121 @@
+/* Global layout */
+.page {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background: #ecf0f3;
+  min-height: 100vh;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  width: 380px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.09);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card.small {
+  width: 330px;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 7px 0;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #4a90e2;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button.secondary {
+  background: #7f8c8d;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Quiz Style */
+.quiz {
+  margin: 12px 0;
+  text-align: left;
+}
+
+.quiz label {
+  font-size: 14px;
+  margin-top: 4px;
+  display: block;
+  color: #555;
+}
+
+/* Match Display */
+.match {
+  display: flex;
+  justify-content: space-between;
+  background: #f7f9fa;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 6px 0;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.score {
+  font-size: 18px;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+/* Users List */
+.userRow {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+h1 {
+  color: #1a73e8;
+  font-size: 26px;
+}
+
+h3 {
+  color: #34495e;
+}
+
+.muted {
+  color: #777;
+  font-size: 13px;
+}
